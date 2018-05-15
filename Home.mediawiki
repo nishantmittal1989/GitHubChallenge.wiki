@@ -5,5 +5,5 @@ This is the documentation for the GitHubHomeTest Project. The details provided c
 
 GitHubHomeTest Project picks up the .csv file(data file) based on the location passed in the the command line arguments and generate the report
 
-Example,
+Example:
 java -jar GitHubHomeTest-1.0.0-SNAPSHOT.jar '/Data.csv'
