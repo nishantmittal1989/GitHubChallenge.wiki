@@ -3,7 +3,15 @@ Welcome to the GitHubChallenge wiki!
 Introduction
 This is the documentation for the GitHubHomeTest Project. The details provided contain information about project, usage and restrictions.
 
-GitHubHomeTest Project picks up the .csv file(data file) based on the location passed in the the command line arguments and generate the report
+GitHubHome Test Project provides you the following results based on the page-view data sourced in through a .csv file:
+ - Top 5 most frequently issued queries (include query counts)? The Project code is structured in such a way that one can also find top n most frequently issued queries (include query counts) by making minimal changes to the EntryPoint.java Class file. For the scope/requirement of this exercise, this project returns only Top 5 most frequently issued queries (include query counts).
 
-Example:
-java -jar GitHubHomeTest-1.0.0-SNAPSHOT.jar '/Data.csv'
+ - Top 5 queries in terms of total number of results clicked (include click counts)? The Project code is structured in such a way that one can also find top n queries in terms of total number of results clicked (include query counts) by making minimal changes to the EntryPoint.java Class file. For the scope/requirement of this exercise, this project returns only Top 5 queries in terms of total number of results clicked (include query counts).
+
+ - Average length of a search session? A search session is the amount of time between the initial search and the time they clicked on the last result.
+
+ - GitHubHomeTest Project picks up the .csv file(data file) based on the location passed in the the command line 
+   arguments or picked up from the properties file and prints the result on the console
+ - .csv file should be stored at the location in the local drive of the system
+ - GitHubHomeTest Project accepts only .csv files for Report generation
+ 
