@@ -1,0 +1,23 @@
+* Welcome to the GitHubChallenge Wiki!
+This is the documentation for the GitHubHomeTest Project. The details provided contain information about project requirements, description and restrictions.
+
+** Introduction
+
+GitHubHomeTest Project provides you the following results based on the page-view data sourced in through a .csv file:
+1. Top 5 most frequently issued queries (include query counts)? 
+2. Top 5 queries in terms of total number of results clicked (include click counts)?
+3. Average length of a search session? A search session is the amount of time between the initial search and the time they clicked on the last result.
+
+For the scope/requirement of this exercise, this project returns only Top 5 queries in terms of total number of results clicked (include query counts).
+ 
+*** Note: 
+The Project code is structured in such a way that one can also find top n queries in terms of total number of results clicked and Top n queries in terms of total number of results clicked by making minimal changes to the EntryPoint.java Class file. 
+
+
+
+*** Restrictions:
+ - GitHubHomeTest Project picks up the .csv file(data file) based on the location passed in the the command line 
+   arguments or picked up from the properties file and prints the result on the console.
+ - .csv file should be stored at the location in the local drive of the system.
+ - GitHubHomeTest Project accepts only .csv files for Report generation.
+ 
