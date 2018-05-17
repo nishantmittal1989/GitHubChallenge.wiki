@@ -13,11 +13,42 @@ For the scope/requirement of this exercise, this project returns only Top 5 quer
 *** Note: 
 The Project code is structured in such a way that one can also find top n queries in terms of total number of results clicked and Top n queries in terms of total number of results clicked by making minimal changes to the EntryPoint.java Class file. 
 
-
-
 *** Restrictions:
  - GitHubHomeTest Project picks up the .csv file(data file) based on the location passed in the the command line 
    arguments or picked up from the properties file and prints the result on the console.
  - .csv file should be stored at the location in the local drive of the system.
  - GitHubHomeTest Project accepts only .csv files for Report generation.
- 
+
+Below is the Console output of the sample report generated out of Sample Data.csv file
+
+
+/<-----------------Result of Top 5 Queries-------------------->/
+
+/Query: /search?q=contrabandage	, Count: 16/
+
+/Query: /search?q=kerchunk	, Count: 16/
+
+/Query: /search?q=Gaudete	, Count: 17/
+
+/Query: /search?q=entosphere	, Count: 19/
+
+/Query: /search?q=crop	, Count: 21/
+
+/<----Result of Top 5 Queries, in terms of Results Clicked---->/
+
+/Query: /search?q=contrabandage	, Count: 44/
+
+/Query: /search?q=entosphere	, Count: 45/
+
+/Query: /search?q=kerchunk	, Count: 46/
+
+/Query: /search?q=hemosalpinx	, Count: 47/
+
+/Query: /search?q=crop	, Count: 58/
+
+/<-------Result of Average length of Search Session----------->/
+
+/Average Time of Session in Seconds: 39.855/
+
+/<--------------------------Done------------------------------>/
+
