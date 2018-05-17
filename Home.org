@@ -20,7 +20,7 @@ The Project code is structured in such a way that one can also find top n querie
  - GitHubHomeTest Project accepts only .csv files for Report generation.
 
 
-Below is the Console output of the sample report generated out of Sample Data.csv file
+*Below is the Console output of the sample report generated out of Sample Data.csv file*
 
 
 /<-----------------Result of Top 5 Queries-------------------->/
